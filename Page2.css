@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background: linear-gradient(135deg, #fff8e7, #f4e6d2);
+}
+
+body > ul {
+    margin: 25px 0 10px;
+    padding-left: 30px;
+    color: #8b2635;
+}
+
+h2 {
+    display: inline-block;
+    margin: 10px 0;
+    color: #8b2635;
+    font-size: 22px;
+}
+
+body > ul li::marker {
+    color: rgb(44, 11, 36);
+    font-size: 1.4em;
+}
+
+.infos {
+    max-width: 500px;
+    margin: 10px 0 25px;
+    padding: 0;
+    list-style: none;
+}
+
+.infos li {
+    margin: 10px 0;
+    padding: 12px 16px;
+    background-color: white;
+    border-left: 5px solid goldenrod;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(80, 45, 20, 0.1);
+}
+
+.infos li::before {
+    content: "✦";
+    margin-right: 10px;
+    color: #8b2635;
+}
+
+body > a img {
+    display: block;
+    width: 220px;
+    max-width: 100%;
+    margin: 25px auto;
+    border: 5px solid white;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(80, 45, 20, 0.2);
+}
+
+ol li {
+    padding: 8px;
+}
+
+ol li::marker{
+    color: #8b2635;
+    font-weight: bold;
+}
+
+a{
+    color: #8b2635;
+}
+
+a:hover {
+    color: goldenrod;
+}
+
+#description {
+    padding: 20px;
+    line-height: 1.8;
+    background-color: white;
+    border: 3px solid #d4a017;
+    border-radius: 12px;
+    box-shadow: 0 0 8px #d4a017, 0 0 18px rgba(212, 160, 23, 0.6);
+}
+

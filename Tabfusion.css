@@ -1,0 +1,81 @@
+body {
+    margin: 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, #fff8e7, #f4e6d2);
+    color: #49323b;
+    font-family: Arial, sans-serif;
+}
+
+table {
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: #fffafd;
+    border: 3px solid #d4a017;
+     box-shadow: 0 0 8px #d4a017, 0 0 18px rgba(212, 160, 23, 0.6);
+}
+
+th,td {
+    border: 1px solid #d4a017;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #8b2635;
+    color: white;
+}
+
+caption {
+    caption-side: top;
+    text-decoration: underline;
+    color: #8b2635;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.parakou {
+    background-color: green;
+    color: white;
+}
+
+.pobe {
+    background-color: red;
+    color: white;
+}
+
+.cotonou {
+    font-weight: bold;
+    font-size: 28px;
+    letter-spacing: 10px;
+    text-align: center;
+}
+
+.calavi {
+    background-color: yellow;
+}
+
+.porto-novo {
+    background-color: red;
+    color: white;
+}
+
+.vertical {
+    writing-mode: vertical-rl;
+    display: inline-block;
+}
+
+.vertical-inverse {
+    writing-mode: vertical-rl;
+    transform: rotate(195deg);
+    display: inline-block;
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+
+.oblique {
+    display: inline-block;
+    transform: rotate(20deg);
+    font-size: 40px;
+    letter-spacing: 8px;
+}

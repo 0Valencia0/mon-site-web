@@ -1,0 +1,81 @@
+body {
+    display: flex;
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #fff8e7, #f4e6d2);
+    color: #49323b;
+    font-family: Arial, sans-serif;
+}
+
+
+.menu-gauche {
+    width: 18%;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #8b2635;
+    color: white;
+}
+
+.menu-gauche h2 {
+    margin-top: 0;
+}
+
+.menu-gauche summary {
+    cursor: pointer;
+}
+
+.menu-gauche a {
+    color: white;
+}
+
+
+.contenu {
+    width: 78%;
+    padding: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffafd;
+    border: 3px solid #d4a017;
+    box-shadow: 0 0 8px #d4a017, 0 0 18px rgba(212, 160, 23, 0.6);
+}
+
+td {
+    width: 33%;
+    padding: 20px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+td img {
+    width: 110px;
+    max-width: 100%;
+    height: auto;
+}
+
+h1 {
+    color: #8b2635;
+    font-size: 30px;
+}
+
+.nom-site {
+    display: block;
+}
+
+.lien-cv {
+    display: block;
+    margin-top: 25px;
+    color: white;
+}
+
+.menu-gauche {
+    display: flex;
+    flex-direction: column;
+}
+
+.lien-cv {
+    margin-top: auto;
+    color: white;
+}
